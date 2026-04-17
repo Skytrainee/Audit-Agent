@@ -32,3 +32,6 @@ outputs/
 venv/
 env/
 .venv/
+
+
+readme.txt
