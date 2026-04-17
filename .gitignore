@@ -1,0 +1,33 @@
+# 环境与配置
+.env
+.env.*
+!.env.example
+
+# VSCode 配置
+.vscode/
+*.code-workspace
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.coverage
+
+# 模型与大文件
+models/
+*.bin
+*.safetensors
+
+# 数据与输出
+data/
+outputs/
+*.log
+*.csv
+*.jsonl
+
+# 虚拟环境
+venv/
+env/
+.venv/
